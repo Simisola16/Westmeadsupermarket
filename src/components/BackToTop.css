@@ -1,0 +1,33 @@
+.back-to-top {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  width: 48px;
+  height: 48px;
+  background: var(--deep-green);
+  color: var(--white);
+  border: none;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(0, 77, 0, 0.3);
+  transition: var(--transition);
+  z-index: 998;
+}
+
+.back-to-top:hover {
+  background: var(--dark-green);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 77, 0, 0.4);
+}
+
+@media (max-width: 768px) {
+  .back-to-top {
+    bottom: 5rem;
+    right: 1rem;
+    width: 44px;
+    height: 44px;
+  }
+}
